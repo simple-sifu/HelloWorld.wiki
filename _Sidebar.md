@@ -1,1 +1,1 @@
-hello
+[sqlite](https://github.com/simple-sifu/HelloWorld/wiki/sqlite-commands)
