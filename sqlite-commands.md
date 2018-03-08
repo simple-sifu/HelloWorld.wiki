@@ -1,4 +1,5 @@
 LNHPMACD01HG8WL:scripts tommy.han$ **sqlite3**
+
     SQLite version 3.20.1 2017-08-24 16:21:36
     Enter ".help" for usage hints.
     Connected to a transient in-memory database.
@@ -7,10 +8,12 @@ LNHPMACD01HG8WL:scripts tommy.han$ **sqlite3**
 sqlite> **.open test.db**
 
 sqlite>** .tables**
+
     Cars
 
 sqlite> **select * from Cars**
-       ...> ;
+    
+    ...> ;
     1|Audi|52642
     2|Mercedes|57127
     3|Skoda|9000
