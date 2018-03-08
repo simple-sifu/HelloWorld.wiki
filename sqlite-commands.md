@@ -1,16 +1,15 @@
     LNHPMACD01HG8WL:scripts tommy.han$ sqlite3
-    LNHPMACD01HG8WL:scripts tommy.han$ **sqlite3**
     SQLite version 3.20.1 2017-08-24 16:21:36
     Enter ".help" for usage hints.
     Connected to a transient in-memory database.
     Use ".open FILENAME" to reopen on a persistent database.
 
-    sqlite> **.open test.db**
+    sqlite> .open test.db
 
-    sqlite> **.tables**
+    sqlite> .tables
     Cars
 
-    sqlite> **select * from Cars**
+    sqlite> select * from Cars
        ...> ;
     1|Audi|52642
     2|Mercedes|57127
