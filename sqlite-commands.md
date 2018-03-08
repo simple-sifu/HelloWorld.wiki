@@ -19,3 +19,8 @@
     6|Citroen|21000
     7|Hummer|41400
     8|Volkswagen|21600
+
+    sqlite> .exit
+    LNHPMACD01HG8WL:scripts tommy.han$
+
+    
