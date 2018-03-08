@@ -23,7 +23,8 @@ sqlite> **select * from Cars**
     7|Hummer|41400
     8|Volkswagen|21600
 
-sqlite>** .exit**
+sqlite> **.exit**
+
     LNHPMACD01HG8WL:scripts tommy.han$
 
     
