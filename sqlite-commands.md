@@ -7,7 +7,7 @@ LNHPMACD01HG8WL:scripts tommy.han$ **sqlite3**
 
 sqlite> **.open test.db**
 
-sqlite>** .tables**
+sqlite> **.tables**
 
     Cars
 
