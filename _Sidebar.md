@@ -2,4 +2,4 @@
 
 [Basic Sqlite tutorial](http://zetcode.com/db/sqlitepythontutorial/)
 
-[Mongo DB](https://api.mongodb.com/python/3.0.3/tutorial.html)
+[Mongo DB](http://api.mongodb.com/python/current/tutorial.html)
