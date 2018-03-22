@@ -6,3 +6,5 @@ Welcome to the HelloWorld wiki!
 [Javascript Functional programming](https://www.youtube.com/watch?v=e-5obm1G_FY)
 
 [Learning community](https://www.recurse.com/about)
+
+[motivation](https://www.inc.com/quora/6-must-read-books-that-will-unlock-your-inner-mental-strength.html)
