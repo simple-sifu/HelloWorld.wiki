@@ -8,3 +8,5 @@ Welcome to the HelloWorld wiki!
 [Learning community](https://www.recurse.com/about)
 
 [motivation](https://www.inc.com/quora/6-must-read-books-that-will-unlock-your-inner-mental-strength.html)
+
+[Declarative vs Imperative](https://tylermcginnis.com/imperative-vs-declarative-programming/)
